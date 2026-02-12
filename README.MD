@@ -64,7 +64,7 @@ Utilizei a inteligência artificial do **Gamma** para transformar o report textu
 
 ![Slide de Contexto](/outputs/reports/figures/Metricas-Chave.png) | ![Slide de Recomendações](/outputs/reports/figures/Receita-por-Segmento.png) 
 ---
-👉 [Clique aqui para visualizar a Apresentação Interativa no Gamma](/outputs/reports/Apresentação-Analise-de-Comportamento-do-Consumidor.pptx)**
+👉 [Clique aqui para visualizar a Apresentação Interativa no Gamma](/outputs/reports/figures/Analise-de-Comportamento-do-Consumidor.pdf)**
 ---
 
 ## 🎓 Conclusão e Aprendizados
