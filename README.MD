@@ -40,7 +40,7 @@ Esta foi a etapa de inteligência, onde respondi a perguntas de negócio complex
 - *Insight Principal:* Descobri que embora a maioria dos clientes não seja assinante (73%), os assinantes recorrentes possuem um padrão de compra distinto.
 
 ### 4. 📊 Dashboard Interativo (Power BI)
-Desenvolvimento de um painel visual focado em **UX/UI** e Storytelling. O arquivo original está disponível em [`Dashboard_Customer_Behavior.pbix`](./dashboard/Dashboard_Customer_Behavior.pbix).
+Desenvolvimento de um painel visual focado em **UX/UI** e Storytelling. O arquivo original está disponível em [`Dashboard_Customer_Behavior.pbix`](/dashboard/costumer_behavior_dashboard.pbix).
 
 ![Preview do Dashboard](/dashboard/dashboard_preview.jpeg)
 
